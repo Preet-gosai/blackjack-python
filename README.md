@@ -67,8 +67,8 @@ blackjack-game/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/blackjack-game.git
-   cd blackjack-game
+   git clone https://github.com/Preet-gosai/blackjack-python.git
+   cd blackjack-python
    ```
 
 2. **Run the game**
